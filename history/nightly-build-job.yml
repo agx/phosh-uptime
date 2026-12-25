@@ -1,7 +1,7 @@
 url: https://salsa.debian.org/BengalOS-team/bengalos-debs
-status: up
-code: 200
-responseTime: 502
-lastUpdated: 2026-12-25T02:51:12.021Z
+status: down
+code: 503
+responseTime: 10132
+lastUpdated: 2026-12-25T15:44:46.949Z
 startTime: 2024-06-01T13:10:50.109Z
 generator: Upptime <https://github.com/upptime/upptime>
